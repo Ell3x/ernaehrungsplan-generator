@@ -1,0 +1,17 @@
+# API-Key & Geheimnisse
+.env
+
+# Python-Bytecode
+__pycache__/
+*.py[cod]
+
+# Virtuelle Umgebung
+venv/
+env/
+.venv/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
